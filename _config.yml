@@ -1,3 +1,6 @@
 markdown: kramdown
-style: matejkala
-exclude: [HELP.md, README.md]
+url: https://chinchilan.github.io
+baseurl: /resume
+title: Chi Lan Doan
+description: Software Developer
+exclude: [HELP.md, README.md, LICENSE]
